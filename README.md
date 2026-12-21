@@ -12,33 +12,32 @@
 
 ---
 
-## 👨‍💻 About Me
+## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Man%20technologist/Default/3D/man_technologist_3d_default.png" width="30" alt="" /> About Me
 
-- 📍 Based in **Chennai, India**
-- ⚛️ Working with the **MERN stack**
-- 🤖 Currently learning to **integrate AI into my workflow**
-- 🌐 See my work on my [**portfolio**](https://karthikeyan230207portfolio.netlify.app/)
+- <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Round%20pushpin/3D/round_pushpin_3d.png" width="22" alt="" /> Based in **Chennai, India**
+- <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Atom%20symbol/3D/atom_symbol_3d.png" width="22" alt="" /> Working with the **MERN stack**
+- <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Robot/3D/robot_3d.png" width="22" alt="" /> Currently learning to **integrate AI into my workflow**
+- <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Globe%20with%20meridians/3D/globe_with_meridians_3d.png" width="22" alt="" /> See my work on my [**portfolio**](https://karthikeyan230207portfolio.netlify.app/)
 
-## 🛠️ Tech Stack
+## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Hammer%20and%20wrench/3D/hammer_and_wrench_3d.png" width="30" alt="" /> Tech Stack
 
 <div align="center">
 
-### 💻 Languages
+### <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Laptop/3D/laptop_3d.png" width="22" alt="" /> Languages
 <img src="https://skillicons.dev/icons?i=python,java,js" alt="Python, Java, JavaScript" />
 
-### 🎨 Frontend
+### <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Artist%20palette/3D/artist_palette_3d.png" width="22" alt="" /> Frontend
 <img src="https://skillicons.dev/icons?i=html,css,react" alt="HTML, CSS, React" />
 
-### ⚙️ Backend and Databases
+### <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Gear/3D/gear_3d.png" width="22" alt="" /> Backend and Databases
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Node.js, Express, MongoDB, MySQL" />
 
-### 🧰 Tools
+### <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Toolbox/3D/toolbox_3d.png" width="22" alt="" /> Tools
 <img src="https://skillicons.dev/icons?i=vscode,git,github,netlify" alt="VS Code, Git, GitHub, Netlify" />
 
 </div>
 
-
-## 📊 GitHub Stats
+## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bar%20chart/3D/bar_chart_3d.png" width="30" alt="" /> GitHub Stats
 
 <div align="center">
 
@@ -52,7 +51,7 @@
 
 <div align="center">
 
-### 🤝 Let's connect and build something together
+### <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Handshake/3D/handshake_3d.png" width="22" alt="" /> Let's connect and build something together
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" alt="Footer wave" width="100%" />
 
